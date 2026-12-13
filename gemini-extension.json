@@ -1,0 +1,11 @@
+{
+  "name": "garrio-support",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to Garrio Support MCP for Shopify customer support email triage, live order context, prepared replies, and human-approved refunds.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "garrio-support": {
+      "httpUrl": "https://shopapp.garr.io/mcp/support"
+    }
+  }
+}

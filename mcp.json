@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "garrio-support": {
+      "type": "streamable-http",
+      "url": "https://shopapp.garr.io/mcp/support"
+    }
+  }
+}

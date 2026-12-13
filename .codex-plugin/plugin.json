@@ -1,0 +1,14 @@
+{
+  "name": "garrio-support",
+  "version": "1.0.0",
+  "description": "Connect OpenAI Codex to Garrio Support MCP for Shopify customer support email triage, live order lookups, prepared replies, and human-approved refunds.",
+  "author": {
+    "name": "Garrio, Inc.",
+    "url": "https://garrio.ai"
+  },
+  "homepage": "https://garrio.ai/tools/support",
+  "repository": "https://github.com/Garrio-Inc/garrio-skills",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

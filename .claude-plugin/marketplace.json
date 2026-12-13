@@ -1,0 +1,32 @@
+{
+  "name": "garrio",
+  "owner": {
+    "name": "Garrio, Inc.",
+    "url": "https://garrio.ai"
+  },
+  "metadata": {
+    "description": "Official Garrio Shopify commerce plugins for Claude Code and agent hosts.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "garrio-support",
+      "source": "./",
+      "description": "Connect Claude to your Shopify customer support email queue and live orders with two-step human approval before sending replies or refunds.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Garrio, Inc.",
+        "url": "https://garrio.ai"
+      },
+      "homepage": "https://garrio.ai/tools/support",
+      "license": "MIT",
+      "keywords": [
+        "shopify",
+        "customer-support",
+        "mcp",
+        "oauth2",
+        "ecommerce"
+      ]
+    }
+  ]
+}

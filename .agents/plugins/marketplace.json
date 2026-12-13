@@ -1,0 +1,20 @@
+{
+  "name": "garrio",
+  "interface": {
+    "displayName": "Garrio Commerce Tools for Shopify"
+  },
+  "plugins": [
+    {
+      "name": "garrio-support",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Customer Support"
+    }
+  ]
+}

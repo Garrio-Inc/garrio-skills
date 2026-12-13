@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "garrio-support": {
+      "type": "http",
+      "url": "https://shopapp.garr.io/mcp/support"
+    }
+  }
+}

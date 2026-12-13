@@ -1,0 +1,20 @@
+{
+  "name": "garrio-support",
+  "version": "1.0.0",
+  "description": "Connect Claude to Garrio Support MCP for live Shopify customer email triage, order lookups, prepared replies, duplicate closing, and human-approved refunds.",
+  "author": {
+    "name": "Garrio, Inc.",
+    "url": "https://garrio.ai"
+  },
+  "homepage": "https://garrio.ai/tools/support",
+  "repository": "https://github.com/Garrio-Inc/garrio-skills",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "customer-support",
+    "mcp",
+    "ecommerce",
+    "refunds",
+    "helpdesk"
+  ]
+}

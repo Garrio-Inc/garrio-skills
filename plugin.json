@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "garrio-skills",
+  "version": "1.0.0",
+  "description": "Governed Shopify customer support plugins, skills, and remote OAuth 2.1 MCP manifests for Claude, ChatGPT, Google Gemini, Muse Code, Antigravity, Codex, Cursor, and VS Code.",
+  "author": {
+    "name": "Garrio, Inc.",
+    "url": "https://garrio.ai",
+    "email": "support@garrio.ai"
+  },
+  "homepage": "https://garrio.ai",
+  "repository": "https://github.com/Garrio-Inc/garrio-skills",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "customer-support",
+    "mcp",
+    "oauth2",
+    "ecommerce",
+    "ai-agents",
+    "muse-code",
+    "garrio"
+  ],
+  "extensions": {
+    "ai.garrio": {
+      "title": "Garrio Commerce Tools for Agents",
+      "oauthAuthorizationServerMetadataUrl": "https://merchant-oauth.garr.io/.well-known/oauth-authorization-server",
+      "protectedResourceMetadataUrl": "https://shopapp.garr.io/.well-known/oauth-protected-resource/mcp/support",
+      "scopes": ["support:agent", "offline_access"],
+      "suiteAvailability": {
+        "support": "live",
+        "marketing": "waitlist",
+        "fulfillment": "waitlist",
+        "finance": "waitlist"
+      }
+    },
+    "com.openai": {
+      "displayName": "Garrio Support",
+      "category": "Customer Support",
+      "shortDescription": "Read Shopify orders, draft customer email replies, and approve refunds from your AI client.",
+      "longDescription": "Garrio Support connects your AI assistant directly to your Shopify store's customer support email queue and live order history via OAuth 2.1. Every outbound customer email and Shopify refund stays staged until you click Approve.",
+      "websiteUrl": "https://garrio.ai/tools/support",
+      "privacyPolicyUrl": "https://garrio.ai/privacy-policy",
+      "termsOfServiceUrl": "https://garrio.ai/terms-of-service",
+      "icons": {
+        "light": "https://garrio.ai/brand/garrio-icon-light-512.png",
+        "dark": "https://garrio.ai/brand/garrio-icon-dark-512.png"
+      }
+    }
+  }
+}
