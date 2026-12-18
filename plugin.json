@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "garrio-skills",
-  "version": "1.1.0",
-  "description": "Official Shopify plugins, skills, and remote OAuth 2.1 MCP manifests for Garrio — connect Claude, ChatGPT, Google Gemini, Muse Code, Antigravity, Codex, Cursor, and VS Code directly to live Shopify store operations with server-enforced human approvals.",
+  "version": "1.1.1",
+  "description": "Connect your AI client to Garrio Support for Shopify. Review customer replies in your client, coordinate tasks, and manage your Knowledge Base. Garrio requires confirmation for refunds and FAQ publishing.",
   "author": {
     "name": "Garrio, Inc.",
     "url": "https://garrio.ai",
@@ -40,7 +40,7 @@
       "displayName": "Garrio Support",
       "category": "Customer Support",
       "shortDescription": "Work Shopify support emails, teammate tasks, Knowledge Base FAQs, and refunds from your AI client.",
-      "longDescription": "Garrio Support connects the Claude, ChatGPT, Google Gemini, or Muse Code account you already pay for directly to your Shopify store's customer support email queue, teammate tasks, Knowledge Base & Brand Voice, and live order history via OAuth 2.1. Every outbound customer email, Shopify refund, and public Help Center FAQ change stays staged until you click Approve. Free plan includes 100 conversations/month.",
+      "longDescription": "Connect your AI client to your Shopify support inbox, orders, teammate tasks, and Knowledge Base via OAuth 2.1. Set your client to ask before each direct reply. Garrio checks the prepared message without a separate send prompt. Garrio requires human confirmation for refunds and FAQ publishing.",
       "websiteUrl": "https://garrio.ai/tools/support",
       "privacyPolicyUrl": "https://garrio.ai/privacy-policy",
       "termsOfServiceUrl": "https://garrio.ai/terms-of-service",

@@ -1,6 +1,6 @@
 {
   "name": "garrio-support",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Connect Gemini CLI to Garrio Support MCP for Shopify customer support email triage, teammate tasks, Knowledge Base & Brand Voice management, live order context, prepared replies, and human-approved refunds.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

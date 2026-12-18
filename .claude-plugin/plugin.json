@@ -1,6 +1,6 @@
 {
   "name": "garrio-support",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Connect Claude to Garrio Support MCP for live Shopify customer email triage, teammate tasks, Knowledge Base & Brand Voice management, order lookups, prepared replies, and human-approved refunds.",
   "author": {
     "name": "Garrio, Inc.",
