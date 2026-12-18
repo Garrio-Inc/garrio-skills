@@ -1,12 +1,13 @@
 # garrio-skills
 
-Official multi-client plugins, agent skills, and remote MCP manifests for **Garrio** — agent-first commerce tools for founder-led Shopify stores.
+Connect your AI client to **Garrio Support** to work through Shopify customer emails, look up orders, coordinate tasks, and manage your Knowledge Base. To access a store, sign in and approve the connection in Shopify Admin.
 
-Connect the personal AI you already pay for (Claude, ChatGPT, Google Gemini, Muse Code, Antigravity, Codex, Cursor, or VS Code) directly to live Shopify store truth with automatic preparation and server-enforced one-click human approvals.
+## Before you send a reply
 
-- **Garrio Support (Production MCP — GA):** Callable today at `https://shopapp.garr.io/mcp/support`. Free ($0/mo, 100 conversations, pauses cleanly at 100, no credit card), Starter ($10/mo, 200 included + $0.10/extra), Professional ($500/mo, unlimited AI + 100 monthly conversations handled end-to-end by Garrio's trained human support team, $1.00/extra human conversation). Bring your own AI subscription separately — zero per-seat fees and zero per-resolution AI markups.
-- **Garrio Marketing, Garrio: Order Fulfillment & Garrio Commerce Economics:** **Waitlist** (`https://garrio.ai/waitlist`) — no public production MCP endpoint yet. Support, Marketing, and Order Fulfillment run as separate dedicated Shopify apps with isolated permissions and billing; Commerce Economics does not yet have a standalone Shopify app.
-- **Security & Compliance:** TAC CASA certified. TLS 1.3 in transit; zero AI model training on merchant emails, orders, or refunds; per-OAuth-grant rate limits.
+- **Direct customer replies.** Set your AI client to ask before every `support_reply_send`. Review the exact message and recipients from `support_reply_prepare` before approving. Garrio checks the prepared reply but does not ask for separate confirmation on a direct send.
+- **Refunds and FAQ publishing.** Garrio requires human confirmation before issuing a Shopify refund or publishing a Help Center FAQ.
+
+See [plans and pricing](https://garrio.ai/pricing) for current limits and [security and TAC CASA information](https://garrio.ai/security) for details on store permissions and data handling. This package covers Support. Visit [Garrio](https://garrio.ai) for Marketing, Order Fulfillment, and Commerce Economics.
 
 ## One-Command Plugin & Skill Installs
 
@@ -53,7 +54,7 @@ npx skills add Garrio-Inc/garrio-skills
 
 | Skill                            | Description                                                                                                                                                                                             | Canonical URL                                                                        |
 | :------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------- |
-| `support-queue`                  | Connect via OAuth 2.1 (PKCE + CIMD), complete zero-touch onboarding, read threads + Shopify order context, prepare/send replies, close duplicates, coordinate teammate tasks, and manage staged refunds via Garrio Support MCP. | `https://garrio.ai/.well-known/agent-skills/support-queue/SKILL.md`                  |
+| `support-queue`                  | Connect via OAuth 2.1 (PKCE + CIMD), read threads and Shopify order details, review and send replies, close duplicates, coordinate teammate tasks, and manage staged refunds. | `https://garrio.ai/.well-known/agent-skills/support-queue/SKILL.md`                  |
 | `support-kb`                     | Manage a Shopify store's Knowledge Base via Garrio Support MCP: triage validation flags, answer unanswered questions, decide suggestions, ground in live store policies, configure Brand Voice, and publish Help Center FAQs.    | `https://garrio.ai/.well-known/agent-skills/support-kb/SKILL.md`                     |
 | `shopify-support-best-practices` | Vendor-neutral Shopify support operations playbook: P0–P4 triage matrix, WISMO and carrier exceptions, staged refund/chargeback escalation guardrails, duplicate hygiene, and prompt-injection defense.                        | `https://garrio.ai/.well-known/agent-skills/shopify-support-best-practices/SKILL.md` |
 
@@ -63,6 +64,22 @@ npx skills add Garrio-Inc/garrio-skills
 - **Antigravity:** `agy mcp add garrio-support https://shopapp.garr.io/mcp/support`
 - **Claude Code:** `claude mcp add --transport http --scope user garrio-support https://shopapp.garr.io/mcp/support`
 - **All clients:** See `https://garrio.ai/connect` or `https://garrio.ai/setup.md`.
+
+## Verify a manual download
+
+Use the named ZIP attached to a release for a verified manual install. The
+automatic GitHub source archives also include repository tools. Choose a
+version from Releases, then run these commands with the GitHub CLI.
+
+```bash
+version=1.1.1
+zip="garrio-skills-$version.zip"
+gh release download "v$version" --repo Garrio-Inc/garrio-skills --pattern "$zip"
+gh attestation verify "$zip" --repo Garrio-Inc/garrio-skills --signer-workflow Garrio-Inc/garrio-skills/.github/workflows/skills.yml --source-ref refs/heads/main
+```
+
+Stop if verification fails. Clients that install from a branch may update
+independently of this ZIP.
 
 ## License
 

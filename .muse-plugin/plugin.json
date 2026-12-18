@@ -1,6 +1,6 @@
 {
   "name": "garrio-support",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Connect Muse Code to Garrio Support MCP for live Shopify customer email triage, order context, prepared replies, and two-step human-approved refunds.",
   "author": {
     "name": "Garrio, Inc.",
