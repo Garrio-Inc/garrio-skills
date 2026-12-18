@@ -1,10 +1,12 @@
 # garrio-skills
 
-Official multi-client plugins, agent skills, and remote MCP manifests for **Garrio — Commerce Tools for Agents** on Shopify.
+Official multi-client plugins, agent skills, and remote MCP manifests for **Garrio** — agent-first commerce tools for founder-led Shopify stores.
 
-- **Garrio Support Tools:** **Live Now (GA)** at `https://shopapp.garr.io/mcp/support` (Free $0/mo, Starter $10/mo, Professional $500/mo including Garrio's trained human support team).
-- **Marketing, Fulfillment & Commerce Economics:** **Waitlist** (`https://garrio.ai/waitlist`).
-- **Compliance:** TAC CASA certified.
+Connect the personal AI you already pay for (Claude, ChatGPT, Google Gemini, Muse Code, Antigravity, Codex, Cursor, or VS Code) directly to live Shopify store truth with automatic preparation and server-enforced one-click human approvals.
+
+- **Garrio Support (Production MCP — GA):** Callable today at `https://shopapp.garr.io/mcp/support`. Free ($0/mo, 100 conversations, pauses cleanly at 100, no credit card), Starter ($10/mo, 200 included + $0.10/extra), Professional ($500/mo, unlimited AI + 100 monthly conversations handled end-to-end by Garrio's trained human support team, $1.00/extra human conversation). Bring your own AI subscription separately — zero per-seat fees and zero per-resolution AI markups.
+- **Garrio Marketing, Garrio: Order Fulfillment & Garrio Commerce Economics:** **Waitlist** (`https://garrio.ai/waitlist`) — no public production MCP endpoint yet. Support, Marketing, and Order Fulfillment run as separate dedicated Shopify apps with isolated permissions and billing; Commerce Economics does not yet have a standalone Shopify app.
+- **Security & Compliance:** TAC CASA certified. TLS 1.3 in transit; zero AI model training on merchant emails, orders, or refunds; per-OAuth-grant rate limits.
 
 ## One-Command Plugin & Skill Installs
 
@@ -51,8 +53,9 @@ npx skills add Garrio-Inc/garrio-skills
 
 | Skill                            | Description                                                                                                                                                                                             | Canonical URL                                                                        |
 | :------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------- |
-| `support-queue`                  | Connect via OAuth 2.1 (PKCE + CIMD), complete zero-touch onboarding, read threads + Shopify order context, prepare/send replies, close duplicates, and manage staged refunds via Garrio Support MCP.    | `https://garrio.ai/.well-known/agent-skills/support-queue/SKILL.md`                  |
-| `shopify-support-best-practices` | Vendor-neutral Shopify support operations playbook: P0–P4 triage matrix, WISMO and carrier exceptions, staged refund/chargeback escalation guardrails, duplicate hygiene, and prompt-injection defense. | `https://garrio.ai/.well-known/agent-skills/shopify-support-best-practices/SKILL.md` |
+| `support-queue`                  | Connect via OAuth 2.1 (PKCE + CIMD), complete zero-touch onboarding, read threads + Shopify order context, prepare/send replies, close duplicates, coordinate teammate tasks, and manage staged refunds via Garrio Support MCP. | `https://garrio.ai/.well-known/agent-skills/support-queue/SKILL.md`                  |
+| `support-kb`                     | Manage a Shopify store's Knowledge Base via Garrio Support MCP: triage validation flags, answer unanswered questions, decide suggestions, ground in live store policies, configure Brand Voice, and publish Help Center FAQs.    | `https://garrio.ai/.well-known/agent-skills/support-kb/SKILL.md`                     |
+| `shopify-support-best-practices` | Vendor-neutral Shopify support operations playbook: P0–P4 triage matrix, WISMO and carrier exceptions, staged refund/chargeback escalation guardrails, duplicate hygiene, and prompt-injection defense.                        | `https://garrio.ai/.well-known/agent-skills/shopify-support-best-practices/SKILL.md` |
 
 ## Direct Remote MCP (Advanced / Custom Setup)
 

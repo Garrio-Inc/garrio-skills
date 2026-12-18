@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Official Garrio Shopify commerce plugins for Claude Code and agent hosts.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "garrio-support",
       "source": "./",
-      "description": "Connect Claude to your Shopify customer support email queue and live orders with two-step human approval before sending replies or refunds.",
-      "version": "1.0.0",
+      "description": "Connect Claude to your Shopify customer support email queue, teammate tasks, Knowledge Base & Brand Voice, and live orders with two-step human approval before sending replies, issuing refunds, or publishing FAQs.",
+      "version": "1.1.0",
       "author": {
         "name": "Garrio, Inc.",
         "url": "https://garrio.ai"
