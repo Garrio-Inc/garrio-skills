@@ -52,11 +52,11 @@ npx skills add Garrio-Inc/garrio-skills
 
 ## Included Skills
 
-| Skill                            | Description                                                                                                                                                                                             | Canonical URL                                                                        |
-| :------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------- |
-| `support-queue`                  | Connect via OAuth 2.1 (PKCE + CIMD), read threads and Shopify order details, review and send replies, close duplicates, coordinate teammate tasks, and manage staged refunds. | `https://garrio.ai/.well-known/agent-skills/support-queue/SKILL.md`                  |
-| `support-kb`                     | Manage a Shopify store's Knowledge Base via Garrio Support MCP: triage validation flags, answer unanswered questions, decide suggestions, ground in live store policies, configure Brand Voice, and publish Help Center FAQs.    | `https://garrio.ai/.well-known/agent-skills/support-kb/SKILL.md`                     |
-| `shopify-support-best-practices` | Vendor-neutral Shopify support operations playbook: P0–P4 triage matrix, WISMO and carrier exceptions, staged refund/chargeback escalation guardrails, duplicate hygiene, and prompt-injection defense.                        | `https://garrio.ai/.well-known/agent-skills/shopify-support-best-practices/SKILL.md` |
+- [Support queue](https://garrio.ai/.well-known/agent-skills/support-queue/SKILL.md) helps you check an order and prepare a customer reply.
+- [Knowledge Base](https://garrio.ai/.well-known/agent-skills/support-kb/SKILL.md) helps you review store answers and Help Center FAQs.
+- [Shopify support basics](https://garrio.ai/.well-known/agent-skills/shopify-support-best-practices/SKILL.md) covers common questions and safe escalation.
+
+After connecting, use the server’s prompts or the guidance offered by your available tools. Confirm the store and permissions before acting. If a tool is unavailable, ask the store owner for help.
 
 ## Direct Remote MCP (Advanced / Custom Setup)
 
@@ -72,7 +72,7 @@ automatic GitHub source archives also include repository tools. Choose a
 version from Releases, then run these commands with the GitHub CLI.
 
 ```bash
-version=1.1.1
+version=1.2.0
 zip="garrio-skills-$version.zip"
 gh release download "v$version" --repo Garrio-Inc/garrio-skills --pattern "$zip"
 gh attestation verify "$zip" --repo Garrio-Inc/garrio-skills --signer-workflow Garrio-Inc/garrio-skills/.github/workflows/skills.yml --source-ref refs/heads/main
